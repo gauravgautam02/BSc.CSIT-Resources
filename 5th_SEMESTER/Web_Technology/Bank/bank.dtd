@@ -1,0 +1,38 @@
+<!ELEMENT bank (name, branch+, customer+)>
+<!ATTLIST bank code ID #REQUIRED>
+
+<!ELEMENT name (#PCDATA)>
+
+<!ELEMENT branch (branchName, address, phone)>
+<!ATTLIST branch branchId ID #REQUIRED>
+
+<!ELEMENT branchName (#PCDATA)>
+<!ELEMENT address (street, city, country)>
+<!ELEMENT street (#PCDATA)>
+<!ELEMENT city (#PCDATA)>
+<!ELEMENT country (#PCDATA)>
+<!ELEMENT phone (#PCDATA)>
+
+<!ELEMENT customer (customerName, email?, account+)>
+<!ATTLIST customer customerId ID #REQUIRED>
+
+<!ELEMENT customerName (#PCDATA)>
+<!ELEMENT email (#PCDATA)>
+
+<!ELEMENT account (balance, transaction*)>
+<!ATTLIST account
+    accountNo CDATA #REQUIRED
+    type (savings | current | fixed) "savings"
+    branchRef IDREF #REQUIRED>
+
+<!ELEMENT balance (#PCDATA)>
+<!ATTLIST balance currency CDATA "NPR">
+
+<!ELEMENT transaction (date, amount, description?)>
+<!ATTLIST transaction
+    txnId ID #REQUIRED
+    kind (deposit | withdrawal | transfer) #REQUIRED>
+
+<!ELEMENT date (#PCDATA)>
+<!ELEMENT amount (#PCDATA)>
+<!ELEMENT description (#PCDATA)>

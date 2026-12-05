@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE bank SYSTEM "bank.dtd">
+<bank code="B001">
+    <name>National Trust Bank</name>
+
+    <branch branchId="BR01">
+        <branchName>Butwal Main Branch</branchName>
+        <address>
+            <street>Traffic Chowk Road</street>
+            <city>Butwal</city>
+            <country>Nepal</country>
+        </address>
+        <phone>071-540000</phone>
+    </branch>
+
+    <branch branchId="BR02">
+        <branchName>Kathmandu Branch</branchName>
+        <address>
+            <street>New Road</street>
+            <city>Kathmandu</city>
+            <country>Nepal</country>
+        </address>
+        <phone>01-4220000</phone>
+    </branch>
+
+    <customer customerId="C101">
+        <customerName>Ram Sharma</customerName>
+        <email>ram@example.com</email>
+
+        <account accountNo="1001001" type="savings" branchRef="BR01">
+            <balance currency="NPR">50000.00</balance>
+            <transaction txnId="T1" kind="deposit">
+                <date>2026-12-01</date>
+                <amount>10000.00</amount>
+                <description>Salary deposit</description>
+            </transaction>
+            <transaction txnId="T2" kind="withdrawal">
+                <date>2026-12-03</date>
+                <amount>2000.00</amount>
+            </transaction>
+        </account>
+    </customer>
+
+    <customer customerId="C102">
+        <customerName>Sita Thapa</customerName>
+        <account accountNo="1001002" type="current" branchRef="BR02">
+            <balance>120000.00</balance>
+        </account>
+    </customer>
+</bank>
