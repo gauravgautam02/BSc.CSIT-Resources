@@ -1,0 +1,17 @@
+<!-- 1.Creating an xml document with its dtd for the list of books. 
+- library has multiple books with single book.
+- single book has isbn attribute
+- book also have name , author, pageand price element
+- book can be written by multiple authors with author-name & email
+- price have currency attributes with npr and usd choice with defaut npr value. -->
+
+<!ELEMENT library (book+)>
+<!ELEMENT book (name, author+, page, price)>
+<!ATTLIST book isbn CDATA #REQUIRED>
+<!ELEMENT name (#PCDATA)>
+<!ELEMENT author (author-name, email)>
+<!ELEMENT author-name (#PCDATA)>
+<!ELEMENT email (#PCDATA)>
+<!ELEMENT page (#PCDATA)>
+<!ELEMENT price (#PCDATA)>
+<!ATTLIST price currency (npr|usd) "npr">

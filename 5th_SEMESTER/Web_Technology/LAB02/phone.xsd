@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Create a xml and xml schema for phone Number with following restrictions
+ -City has list of city names (Butwal,Chitwan, Kathmandu , Biratnagar)
+ -Gender has one of 3 values (Male, Female, Others)
+ -Area code has 3 digit values
+-->
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+    <xs:element name="PhoneNumber">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="Name" type="xs:string"/>
+                <xs:element name="City">
+                    <xs:simpleType>
+                        <xs:restriction base="xs:string">
+                            <xs:enumeration value="Butwal"/>
+                            <xs:enumeration value="Chitwan"/>
+                            <xs:enumeration value="Kathmandu"/>
+                            <xs:enumeration value="Biratnagar"/>
+                        </xs:restriction>
+                    </xs:simpleType>
+                </xs:element>
+                <xs:element name="Gender">
+                    <xs:simpleType>
+                        <xs:restriction base="xs:string">
+                            <xs:enumeration value="Male"/>
+                            <xs:enumeration value="Female"/>
+                            <xs:enumeration value="Others"/>
+                        </xs:restriction>
+                    </xs:simpleType>
+                </xs:element>
+                <xs:element name="AreaCode">
+                    <xs:simpleType>
+                        <xs:restriction base="xs:string">
+                            <xs:pattern value="[0-9]{3}"/>
+                        </xs:restriction>
+                    </xs:simpleType>
+                </xs:element>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+</xs:schema>

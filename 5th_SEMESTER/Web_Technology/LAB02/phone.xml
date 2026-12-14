@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Create a xml and xml schema for phone Number with following restrictions
+ -City has list of city names (Butwal,Chitwan, Kathmandu , Biratnagar)
+ -Gender has one of 3 values (Male, Female, Others)
+ -Area code has 3 digit values
+-->
+
+<!DOCTYPE PhoneNumber SYSTEM "phone.dtd">
+
+<PhoneNumber>
+    <Name>Gaurav Gautam</Name>
+    <City>Butwal</City>
+    <Gender>Male</Gender>
+    <AreaCode>071</AreaCode>
+</PhoneNumber>

@@ -1,0 +1,7 @@
+
+<!ELEMENT PhoneNumber (Name, City, Gender, AreaCode)>
+
+<!ELEMENT Name (#PCDATA)>
+<!ELEMENT City (#PCDATA)>
+<!ELEMENT Gender (#PCDATA)>
+<!ELEMENT AreaCode (#PCDATA)>

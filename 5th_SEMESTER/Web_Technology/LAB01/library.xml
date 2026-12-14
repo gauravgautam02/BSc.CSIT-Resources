@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE library SYSTEM "library.dtd">
+<library>
+    <book isbn="978-9937-12345-1">
+        <name>Web Technology</name>
+        <author>
+            <author-name>Gaurav Gautam</author-name>
+            <email>gauravgautam.np@gmail.com</email>
+        </author>
+        <author>
+            <author-name>Sandesh Aryal</author-name>
+            <email>sandesharyal@gmail.com</email>
+        </author>
+        <page>450</page>
+        <price currency="npr">1200</price>
+    </book>
+
+    <book isbn="978-9937-12345-2">
+        <name>XML Programming</name>
+        <author>
+            <author-name>Dinesh Tanden</author-name>
+            <email>dineshtanden@gmail.com</email>
+        </author>
+        <author>
+            <author-name>Sandesh Aryal</author-name>
+            <email>sandesharyal@gmail.com</email>
+        </author>
+        <page>300</page>
+        <price currency="usd">15</price>
+    </book>
+</library>
+
+
+
+<!-- 1.Creating an xml document with its dtd for the list of books. 
+- library has multiple books with single book.
+- single book has isbn attribute
+- book also have name , author, pageand price element
+- book can be written by multiple authors with author-name & email
+- price have currency attributes with npr and usd choice with defaut npr value. -->
