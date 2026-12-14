@@ -1,16 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<!-- 2.Create a xml and xml schema for phone Number with following restrictions
- -City has list of city names (Butwal,Chitwan, Kathmandu , Biratnagar)
- -Gender has one of 3 values (Male, Female, Others)
- -Area code has 3 digit values
--->
+<!-- Create a DTD, XML document and XML Schema for phone number information with the following restrictions:
+
+- Name must contain first name and last name.
+- City must have one of the following values: Butwal, Chitwan, Kathmandu or Biratnagar.
+- Gender must have one of the following values: Male, Female or Others.
+- Area code must contain exactly three digits.-->
 
 <!DOCTYPE PhoneNumber SYSTEM "phone.dtd">
-
-<PhoneNumber>
-    <Name>Gaurav Gautam</Name>
-    <City>Butwal</City>
-    <Gender>Male</Gender>
-    <AreaCode>071</AreaCode>
+<PhoneNumber
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="phone.xsd">
+    <Title>Phone Number Records</Title>
+    <Entries>
+        <Entry>
+            <Name gender="Male">
+                <FirstName>Gaurav</FirstName>
+                <LastName>Gautam</LastName>
+            </Name>
+            <Phone>9845123456</Phone>
+            <AreaCode>071</AreaCode>
+            <City>Kathmandu</City>
+        </Entry>
+        <Entry>
+            <Name gender="Female">
+                <FirstName>Sita</FirstName>
+                <LastName>Sharma</LastName>
+            </Name>
+            <Phone>9801234567</Phone>
+            <AreaCode>056</AreaCode>
+            <City>Chitwan</City>
+        </Entry>
+    </Entries>
 </PhoneNumber>

@@ -1,7 +1,23 @@
+<!-- Create a DTD, XML document and XML Schema for phone number information with the following
+restrictions:
 
-<!ELEMENT PhoneNumber (Name, City, Gender, AreaCode)>
+- Name must contain first name and last name.
+- City must have one of the following values: Butwal, Chitwan, Kathmandu or Biratnagar.
+- Gender must have one of the following values: Male, Female or Others.
+- Area code must contain exactly three digits.-->
 
-<!ELEMENT Name (#PCDATA)>
-<!ELEMENT City (#PCDATA)>
-<!ELEMENT Gender (#PCDATA)>
+
+<!ELEMENT PhoneNumber (Title, Entries)>
+<!ATTLIST PhoneNumber
+    xmlns:xsi CDATA #IMPLIED
+    xsi:noNamespaceSchemaLocation CDATA #IMPLIED>
+<!ELEMENT Title (#PCDATA)>
+<!ELEMENT Entries (Entry+)>
+<!ELEMENT Entry (Name, Phone, AreaCode, City)>
+<!ELEMENT Name (FirstName, LastName)>
+<!ATTLIST Name gender (Male | Female | Others) #REQUIRED>
+<!ELEMENT FirstName (#PCDATA)>
+<!ELEMENT LastName (#PCDATA)>
+<!ELEMENT Phone (#PCDATA)>
 <!ELEMENT AreaCode (#PCDATA)>
+<!ELEMENT City (#PCDATA)>
