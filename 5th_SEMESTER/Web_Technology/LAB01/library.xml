@@ -21,10 +21,6 @@
             <author-name>Dinesh Tanden</author-name>
             <email>dineshtanden@gmail.com</email>
         </author>
-        <author>
-            <author-name>Sandesh Aryal</author-name>
-            <email>sandesharyal@gmail.com</email>
-        </author>
         <page>300</page>
         <price currency="usd">15</price>
     </book>
