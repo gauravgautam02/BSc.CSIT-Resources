@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Question: Create an XML document to list employees and convert that XML document to HTML to
+show the list of employees with their information in an HTML table. -->
+
+<?xml-stylesheet type="text/xsl" href="employees.xsl"?>
+
+<employees>
+    <employee>
+        <id>101</id>
+        <name>Gaurav Gautam</name>
+        <address>Butwal</address>
+        <department>IT</department>
+        <salary>30000</salary>
+    </employee>
+
+    <employee>
+        <id>102</id>
+        <name>Ram Sharma</name>
+        <address>Kathmandu</address>
+        <department>HR</department>
+        <salary>35000</salary>
+    </employee>
+
+    <employee>
+        <id>103</id>
+        <name>Sita Thapa</name>
+        <address>Chitwan</address>
+        <department>Finance</department>
+        <salary>40000</salary>
+    </employee>
+
+    <employee>
+        <id>104</id>
+        <name>Hari KC</name>
+        <address>Pokhara</address>
+        <department>Management</department>
+        <salary>45000</salary>
+    </employee>
+</employees>
