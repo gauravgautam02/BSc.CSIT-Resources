@@ -28,12 +28,4 @@ show the list of employees with their information in an HTML table. -->
         <department>Finance</department>
         <salary>40000</salary>
     </employee>
-
-    <employee>
-        <id>104</id>
-        <name>Hari KC</name>
-        <address>Pokhara</address>
-        <department>Management</department>
-        <salary>45000</salary>
-    </employee>
 </employees>
