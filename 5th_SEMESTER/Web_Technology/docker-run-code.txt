@@ -1,0 +1,12 @@
+# Start containers in detached mode
+docker compose up -d
+
+# List running containers to verify services are up
+docker ps
+
+# Connect to the Postgres container's psql as user 'postgres' to the 'dbms' database
+# Replace 'postgres-db' with your container name if different
+docker exec -it wt-database mysql -u gaurav -p
+
+Use another database
+USE LAB04;
