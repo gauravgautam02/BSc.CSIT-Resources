@@ -9,4 +9,4 @@ docker ps
 docker exec -it wt-database mysql -u gaurav -p
 
 Use another database
-USE LAB04;
+USE wt;
